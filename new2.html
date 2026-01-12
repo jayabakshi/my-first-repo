@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Embedded CSS Example</title>
+
+    <style>
+        a:link {
+            color: blue;
+        }
+        a:visited {
+            color: purple;
+        }
+        a:hover {
+            color: green;
+        }
+        a:active {
+            color: red;
+        }
+
+        p::first-letter {
+            font-size: 30px;
+            color: darkred;
+        }
+
+        p::first-line {
+            font-weight: bold;
+        }
+    </style>
+
+</head>
+<body>
+
+    <a href="#">Click this link</a>
+
+    <p>
+        This is the first paragraph. It uses pseudo-elements to style
+        the first letter and first line.
+    </p>
+
+    <p>
+        This is the second paragraph. Pseudo-elements are applied here
+        as well.
+    </p>
+
+</body>
+</html>
